@@ -21,21 +21,24 @@
 
 ##Known Issues
 
- - Don't use install.sh for now, it need an deep update before.
- - Can't use nvidia-installer to install the driver and nvidia-installer send ERROR messsage. This is nvidia-drm fault. The script use its work-arround to solve that issue (prime/bumblebee issue only ?).
- - Because of the driver and libs custom install dirs nvidia-installer send WARNINGS when installing libs. Don't take care of it. Nvidia-isntaller like to complain anyway.
- - There a very anoying issue with libnvidia-wfb.so over Bumblebee and Prime. The script work arround and replace it by the system default libwfb.so, waiting for Nvidia© DEVs to fix this issue, but I don't thing they really care.
+ - Bescause of many changes in the code, install.sh is probably useless at the moment. It has been replaced by a classic Makefile. So, no custom install yet.
+ - There's a nvidia-drm issue with nevidia-installer. Nvidia-installer send ERROR messsage because it try to unload nvidia-drm.
+ 
+  The script use its work-arround to solve that. It's maybe a prime/bumblebee issue. But nothing sure.
+ - Because of the driver and libs custom install dirs nvidia-installer send WARNINGS when installing libs. Don't take care of it. Nvidia-installer like to complain anyway.
+ - There a very anoying issue with libnvidia-wfb.so over Bumblebee and Prime. The script work arround and replace it by the system default libwfb.so. We still waiting for Nvidia© DEVs to fix this issue, but I don't thing they really care.
+ 
   The big matter with this issue is the window manager use it constantly, so there are troubles in desktop behaviour, particulary in game fullscreen mode activation or FPS. Well it sucks... 
 
 
-##Zenvidia by pyctures
+##Zenvidia in pictures
  Zenvidia main menu | Driver install menu
  ------------------ | -------------------
- ![zenvidia main](/capture/zen_master.png) | ![zenvidia install](/capture/zen_install.png) 
- Driver Update Menu | Tools menu
- ![zenvidia update](/capture/zen_update.png) | ![zenvidia tools](/capture/zen_tools.png)
- Test and support menu | Optimus menu
- ![zenvidia support](/capture/zen_support.png) | ![zenvidia support](/capture/zen_optimus.png)
+ [[/capture/zen_master.png]] | [[/capture/zen_install.png]] 
+ **Driver Update Menu | **Tools menu**
+ [[/capture/zen_update.png]] | [[/capture/zen_tools.png]]
+ **Test and support menu** | **Optimus menu**
+ [[/capture/zen_support.png]] | [[/capture/zen_optimus.png]]
 
 ## Help wanted
 
