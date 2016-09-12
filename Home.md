@@ -14,7 +14,7 @@
  - [ ] Auto purge Bumblebee old xorg and conf from /usr/local/etc 
  - [ ] Clean the code of old and now useless functions.
  - [ ] get user commments (hoping!)
- - [ ] rewrite install.sh or write a Makefile.
+ - [x] rewrite install.sh or write a Makefile.
  - [ ] Add others languages packs (but need translators!).
  - [ ] learn english (sic)
  - [ ] taking some time to drink a beer with friends some day...
@@ -39,6 +39,8 @@
  [[/capture/zen_update.png]] | [[/capture/zen_tools.png]]
  **Test and support menu** | **Optimus menu**
  [[/capture/zen_support.png]] | [[/capture/zen_optimus.png]]
+ **Glx test menu** | **Build / Rebuild menu**
+ [[/capture/zen_glx.png]] | [[/capture/zen_builds.png]]
 
 ## Help wanted
 
