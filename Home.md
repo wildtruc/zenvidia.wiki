@@ -1,5 +1,5 @@
 # Zenvidia Wiki
-
+[[/capture/swiss_knife]]
 ------------
 
 ##TODO
