@@ -1,17 +1,30 @@
 # Zenvidia Wiki
 [[/capture/swiss_knife.png]]
 ------------
+##Known Issues
+
+ - Bescause of many changes in the code, install.sh is probably useless at the moment. It has been replaced by a classic Makefile. So, no custom install yet.
+ - There's a nvidia-drm issue with nevidia-installer. Nvidia-installer send ERROR messsage because it try to unload nvidia-drm no matter '--skip-module-unload' is passed or not.
+ 
+  The script use its work-arround to solve that. It's maybe a prime/bumblebee issue. But nothing sure.
+ - Because of the driver and libs custom install dirs nvidia-installer send WARNINGS when installing libs. Don't take care of it. Nvidia-installer like to complain anyway.
+ - There a very anoying issue with libnvidia-wfb.so over Bumblebee and Prime. The script work arround and replace it by the system default libwfb.so. We still waiting for Nvidia© DEVs to fix this issue, but I don't thing they really care.
+ 
+  The big matter with this issue is the window manager use it constantly, so there are troubles in desktop behaviour, particulary in game fullscreen mode activation or FPS. Well, it sucks... 
+
+------------
 
 ##TODO
 
- - [x] Fix OpenCL conf in /etc/OpenCL (not needed)
+ - [x] Fix OpenCL conf in /etc/OpenCL (finally not needed)
  - [x] Fix Backup function.
  - [x] Fix GLX test for Prime use.
- - [x] Write per distro plugin, they are inside the code for the moment, not a very good way.
+ - [ ] Write per distro plugin out of the code (pending).
  - [x] Write color scheme outside the code, better way to customized gui colors.
- - [x] Add a xterm window when building driver for better clarity
- - [ ] Define all configuration files in install dir /etc
- - [ ] Auto purge Bumblebee old xorg and conf from /usr/local/etc 
+ - [x] Add a xterm window when building driver for better clarity.
+ - [ ] Fix libvdpau linking for Optimus (broken, there's no way to play a video with it).
+ - [ ] Define all configuration files in install dir /etc.
+ - [ ] Auto purge Bumblebee & Prime from old xorg and conf.
  - [ ] Clean the code of old and now useless functions.
  - [ ] get user commments (hoping!)
  - [x] rewrite install.sh or write a Makefile.
@@ -19,32 +32,25 @@
  - [ ] learn english (sic)
  - [ ] taking some time to drink a beer with friends some day...
 
-##Known Issues
-
- - Bescause of many changes in the code, install.sh is probably useless at the moment. It has been replaced by a classic Makefile. So, no custom install yet.
- - There's a nvidia-drm issue with nevidia-installer. Nvidia-installer send ERROR messsage because it try to unload nvidia-drm.
- 
-  The script use its work-arround to solve that. It's maybe a prime/bumblebee issue. But nothing sure.
- - Because of the driver and libs custom install dirs nvidia-installer send WARNINGS when installing libs. Don't take care of it. Nvidia-installer like to complain anyway.
- - There a very anoying issue with libnvidia-wfb.so over Bumblebee and Prime. The script work arround and replace it by the system default libwfb.so. We still waiting for Nvidia© DEVs to fix this issue, but I don't thing they really care.
- 
-  The big matter with this issue is the window manager use it constantly, so there are troubles in desktop behaviour, particulary in game fullscreen mode activation or FPS. Well it sucks... 
-
+##Dev Log
+ - (2016-13-09) : Add Unbuntu/Mint, Mageia, OpenMandriva to plugins repo.
+ - (2016-14-09) : Changed Prime compile behaviour. Pull resquest on GIT repo wasn't very clear.
+ - (2016-15-09) : Made some weird mistake on mod version check and fixed it.
 
 ##Zenvidia in pictures
  Zenvidia main menu | Driver install menu
  ------------------ | -------------------
  [[/capture/zen_master.png]] | [[/capture/zen_install.png]] 
- **Driver Update Menu | **Tools menu**
+ **Driver Update Menu** | **Tools menu**
  [[/capture/zen_update.png]] | [[/capture/zen_tools.png]]
  **Test and support menu** | **Optimus menu**
  [[/capture/zen_support.png]] | [[/capture/zen_optimus.png]]
  **Glx test menu** | **Build / Rebuild menu**
  [[/capture/zen_glx.png]] | [[/capture/zen_builds.png]]
 
-## Help wanted
+# Help wanted
 
-# Languages
+## Languages
  - [x] English.
  - [x] French.
  - [ ] Deutsch.
@@ -55,13 +61,13 @@
  - [ ] Japanese.
  - and many others.
 
-# Distro conf plugins
+## Distro conf plugins
  - [x] Fedora / Red Hat
  - [x] Debian
- - [ ] Ubuntu (probably same as Debian, but not sure)
- - [ ] Mint (probably same as Debian, but not sure)
+ - [x] Ubuntu (finally not the same as Debian)
+ - [x] Mint (same as Ubuntu)
  - [x] Mageia (need better checks)
- - [ ] OpenMandriva
+ - [x] OpenMandriva
  - [ ] Arch
  - [ ] Gentoo
  - and many others.
