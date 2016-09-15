@@ -33,9 +33,10 @@
  - [ ] taking some time to drink a beer with friends some day...
 
 ##Dev Log
- - (2016-15-09) : fixed libvdpau links, mplayer working perfectly over vdpau. Still need to know compatibility with all distros.
-                : replaced script conf edit by basic conf edit in 'Edit script config' section.
- - (2016-15-09) : Made some weird mistake on mod version check and fixed it.
+ - (2016-15-09)
+   - Made some weird mistake on mod version check and fixed it.
+   - Fixed libvdpau links, mplayer working perfectly over vdpau. Still need to know compatibility with all distros
+   - Replaced script conf edit by basic conf edit in 'Edit script config' section.
  - (2016-14-09) : Changed Prime compile behaviour. Pull resquest on GIT repo wasn't very clear.
  - (2016-13-09) : Add Unbuntu/Mint, Mageia, OpenMandriva to plugins repo.
 
