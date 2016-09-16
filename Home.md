@@ -23,22 +23,30 @@
  - [x] Write color scheme outside the code, better way to customized gui colors.
  - [x] Add a xterm window when building driver for better clarity.
  - [x] Fix libvdpau linking for Optimus (broken, there's no way to play a video with it).
+ - [x] Check to not backup active repo twice.
+ - [ ] Add tar gz archive option to backup.
  - [ ] Define all configuration files in install dir /etc.
- - [ ] Auto purge Bumblebee & Prime from old xorg and conf.
+ - [x] Auto purge Bumblebee & Prime from old xorg and conf.
  - [ ] Clean the code of old and now useless functions.
  - [ ] get user commments (hoping!)
  - [x] rewrite install.sh or write a Makefile.
  - [ ] Add others languages packs (but need translators!).
+ 
  - [ ] learn english (sic)
  - [ ] taking some time to drink a beer with friends some day...
 
 ##Dev Log
+ - (2016-16-09)
+   - fixed backup section system libs vars.
+   - Add better colors to xterm and a space reservation in case of cairo-dock use as right/left dock. Modified color.conf/basic.conf as appropriate.
+   - Add auto clean up for Bumblebee old configs.
+   - Fixed none updated var in libs installer.
  - (2016-15-09)
    - Made some weird mistake on mod version check and fixed it.
    - Fixed libvdpau links, mplayer working perfectly over vdpau. Still need to know compatibility with all distros
    - Replaced script conf edit by basic conf edit in 'Edit script config' section.
- - (2016-14-09) : Changed Prime compile behaviour. Pull resquest on GIT repo wasn't very clear.
- - (2016-13-09) : Add Unbuntu/Mint, Mageia, OpenMandriva to plugins repo.
+ - (2016-14-09) - Changed Prime compile behaviour. Pull resquest on GIT repo wasn't very clear.
+ - (2016-13-09) - Add Unbuntu/Mint, Mageia, OpenMandriva to plugins repo.
 
 ##Zenvidia in pictures
  Zenvidia main menu | Driver install menu
