@@ -6,7 +6,7 @@
  - Bescause of many changes in the code, install.sh is probably useless at the moment. It has been replaced by a classic Makefile. So, no custom install yet.
  - There's a nvidia-drm issue with nevidia-installer. Nvidia-installer send ERROR messsage because it try to unload nvidia-drm no matter '--skip-module-unload' is passed or not.
  
-  The script use its work-arround to solve that. It's maybe a prime/bumblebee issue. But nothing sure.
+  The script use its work-arround to solve that. It's maybe a prime/bumblebee issue, but nothing sure.
  - Because of the driver and libs custom install dirs nvidia-installer send WARNINGS when installing libs. Don't take care of it. Nvidia-installer like to complain anyway.
  - There a very anoying issue with libnvidia-wfb.so over Bumblebee and Prime. The script work arround and replace it by the system default libwfb.so. We still waiting for Nvidia© DEVs to fix this issue, but I don't thing they really care.
  
@@ -16,6 +16,7 @@
 
 ##TODO
 
+ - [x] Include zenvidia update in update tools 
  - [x] Fix OpenCL conf in /etc/OpenCL (finally not needed)
  - [x] Fix Backup function.
  - [x] Fix GLX test for Prime use.
@@ -28,14 +29,25 @@
  - [ ] Define all configuration files in install dir /etc.
  - [x] Auto purge Bumblebee & Prime from old xorg and conf.
  - [ ] Clean the code of old and now useless functions.
+ - [ ] Write a Help file.
  - [ ] get user commments (hoping!)
  - [x] rewrite install.sh or write a Makefile.
  - [ ] Add others languages packs (but need translators!).
- 
  - [ ] learn english (sic)
  - [ ] taking some time to drink a beer with friends some day...
 
 ##Dev Log
+ - (2016-23-09)
+   - Created a zen_notify script that only check driver and source update, then notify it to the desktop. Can be used with and without zenvidia with a few tricks.
+   - Added 2 desktop files. 1 to launch Zenvidia from Setting menu, 1 for zen_notify to start at user session boot time.
+ - (2016-22-09)
+   - Add zenvidida update script to menu update. Modified GIT Makefile as appropriate.
+   - Changed var optimus_src to local_src. GIT source repos are definitivly located in /usr/local/src
+ - (2016-19-09)
+   - Add old libs backup to primus build function.
+   - re-designed dependencies check & add packages list to distro conf.
+   - re-designed nvidia-installer to check and install at first start only.
+   - re-design first install command
  - (2016-16-09)
    - fixed backup section system libs vars.
    - Add better colors to xterm and a space reservation in case of cairo-dock use as right/left dock. Modified color.conf/basic.conf as appropriate.
