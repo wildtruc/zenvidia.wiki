@@ -38,6 +38,11 @@
 
 ##Dev Log
  - (2016-23-09)
+   - Forgot 'wget' in dependencies list, fixed a few stupid mistakes.
+   - Trying my first install on a clean system in single GPU mode (sic). Many bugs.
+   - Re-design hardware detection (because the bug), fixed fex other little things.
+   - Added nouveau blacklisting in modprobe and grub.
+ - (2016-23-09)
    - Created a zen_notify script that only check driver and source update, then notify it to the desktop. Can be used with and without zenvidia with a few tricks.
    - Added 2 desktop files. 1 to launch Zenvidia from Setting menu, 1 for zen_notify to start at user session boot time.
  - (2016-22-09)
