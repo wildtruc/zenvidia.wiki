@@ -9,6 +9,7 @@
   The script use its work-arround to solve that. It's maybe a prime/bumblebee issue, but nothing sure.
  - Because of the driver and libs custom install dirs nvidia-installer send WARNINGS when installing libs. Don't take care of it. Nvidia-installer like to complain anyway.
  - There a very anoying issue with libnvidia-wfb.so over Bumblebee and Prime. The script work arround and replace it by the system default libwfb.so. We still waiting for Nvidia© DEVs to fix this issue, but I don't thing they really care.
+ - A rescent test and update reveal libnvidia-wfb.so is broken in every kind of style. So, this is not a Bumblebee/Prime issue.
  
   The big matter with this issue is the window manager use it constantly, so there are troubles in desktop behaviour, particulary in game fullscreen mode activation or FPS. Well, it sucks... 
 
@@ -37,6 +38,10 @@
  - [ ] taking some time to drink a beer with friends some day...
 
 ##Dev Log
+ - (2016-24-09)
+   - After many test under Single GPU, many little stupid errors appeared and fixed.
+   - It seems that nvidia-installer --modules-only doesn't compil for a first install, but the work arrounds does.
+   - It seems too that libnvidia-wfb.so is broken for all kind of type of install. Fixed by linking system one. 
  - (2016-23-09)
    - Forgot 'wget' in dependencies list, fixed a few stupid mistakes.
    - Trying my first install on a clean system in single GPU mode (sic). Many bugs.
