@@ -10,8 +10,7 @@
  - Because of the driver and libs custom install dirs nvidia-installer send WARNINGS when installing libs. Don't take care of it. Nvidia-installer like to complain anyway.
  - There a very anoying issue with libnvidia-wfb.so over Bumblebee and Prime. The script work arround and replace it by the system default libwfb.so. We still waiting for Nvidia© DEVs to fix this issue, but I don't thing they really care.
  - A rescent test and update reveal libnvidia-wfb.so is broken in every kind of style. So, this is not a Bumblebee/Prime issue.
- 
-  The big matter with this issue is the window manager use it constantly, so there are troubles in desktop behaviour, particulary in game fullscreen mode activation or FPS. Well, it sucks... 
+ - It appears that the install main directory can't be done in any custom way. In example, /usr/local/DRIVERS/nvidia works for the main environement and native game, but wont for Wine game or Steam. Placed in /opt/nvidia make it. I will some other place to see what's the better. For now default will be ion /opt.
 
 ------------
 
@@ -38,6 +37,10 @@
  - [ ] taking some time to drink a beer with friends some day...
 
 ##Dev Log
+ - (2016-27-09)
+   - Default install replaced to /opt directory after Wine and Steam issues with /usr/local/DRIVERS.
+   - xorg conf file is now available for Single GPU install type.
+   - create a zen_notify_standalone for those that really don't care of to do something with Zenvidia. 
  - (2016-24-09)
    - After many test under Single GPU, many little stupid errors appeared and fixed.
    - It seems that nvidia-installer --modules-only doesn't compil for a first install, but the work arrounds does.
