@@ -37,6 +37,14 @@
  - [ ] taking some time to drink a beer with friends some day...
 
 ##Dev Log
+ - (2016-03-10)
+   - Changeda few var name to make the code more readable.
+   - Remove old unuseful vars.
+   - Add an independant confirmatio nwindow.
+   - Add 'broken install repair' in 'tools' menu. It will relink, install, fix an existent Nvidia install on a newly distro/system install (if your Nvidia Dirs are installed on a separate /usr/local partition).
+ - (2016-30-09)
+   - Added 2 new options in basic.conf redarding xterm window delay before auto close or hold it. Useful when user like to get time to read what's happening in it (like me).
+   - Modified the update.sh script to update configuration files without change options already customized by user.
  - (2016-27-09)
    - Default install replaced to /opt directory after Wine and Steam issues with /usr/local/DRIVERS.
    - xorg conf file is now available for Single GPU install type.
