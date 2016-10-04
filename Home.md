@@ -37,6 +37,9 @@
  - [ ] taking some time to drink a beer with friends some day...
 
 ##Dev Log
+ - (2016-04-10)
+   - update.sh : changed insertion/replecement method.
+   - zenvidia.sh : modified zenvidia_update function for better log ouput.
  - (2016-03-10)
    - Changeda few var name to make the code more readable.
    - Remove old unuseful vars.
@@ -56,7 +59,7 @@
  - (2016-23-09)
    - Forgot 'wget' in dependencies list, fixed a few stupid mistakes.
    - Trying my first install on a clean system in single GPU mode (sic). Many bugs.
-   - Re-design hardware detection (because the bug), fixed fex other little things.
+   - Re-design hardware detection (because the bug), also fixed other little things.
    - Added nouveau blacklisting in modprobe and grub.
  - (2016-23-09)
    - Created a zen_notify script that only check driver and source update, then notify it to the desktop. Can be used with and without zenvidia with a few tricks.
