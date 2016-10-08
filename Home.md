@@ -12,6 +12,9 @@
  - A rescent test and update reveal libnvidia-wfb.so is broken in every kind of install style. So, this is not a Bumblebee/Prime issue.
  - It appears that the install main directory can't be done in any custom way. In example, ```/usr/local/DRIVERS/nvidia``` works for the main environement and native game, but wont for Wine game or Steam. Placed in ```/opt/nvidia``` make it. I will look for some other place to see what's the better. For now default will be on ```/opt```.
 
+##Possible Issues
+ - Ubuntu and Debian Like users: If you experience problems with Wine games or apps, tell me. The directories where the libs are pointing is very long and Wine could have some difficulties to find them. We will find a way to fix this.
+
 ------------
 
 ##TODO
@@ -37,13 +40,17 @@
  - [ ] taking some time to drink a beer with friends some day...
 
 ##Dev Log
+ - (2016-08-10)
+   - Add restoration backed up drivers 'restore_pcks' function.
+   - Modified GIT source priviledge management to let default user make a ```git --fecth --dry-run``` to check GIT repos with zen_notify.
+   - A few little change in 'fix_broken_install'.
  - (2016-04-10)
    - update.sh : changed insertion/replecement method.
    - zenvidia.sh : modified zenvidia_update function for better log ouput.
  - (2016-03-10)
    - Changeda few var name to make the code more readable.
    - Remove old unuseful vars.
-   - Add an independant confirmatio nwindow.
+   - Add an independant confirmatio window.
    - Add 'broken install repair' in 'tools' menu. It will relink, install, fix an existent Nvidia install on a newly distro/system install (if your Nvidia Dirs are installed on a separate /usr/local partition).
  - (2016-30-09)
    - Added 2 new options in basic.conf redarding xterm window delay before auto close or hold it. Useful when user like to get time to read what's happening in it (like me).
