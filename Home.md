@@ -28,7 +28,6 @@
  - [x] Add a xterm window when building driver for better clarity.
  - [x] Fix libvdpau linking for Optimus (broken, there's no way to play a video with it).
  - [x] Check to not backup active repo twice.
- - [ ] Add tar gz archive option to backup.
  - [ ] Define all configuration files in install dir /etc.
  - [x] Auto purge Bumblebee & Prime from old xorg and conf.
  - [ ] Clean the code of old and now useless functions.
@@ -38,8 +37,17 @@
  - [ ] Add others languages packs (but need translators!).
  - [ ] learn english (sic)
  - [ ] taking some time to drink a beer with friends some day...
+ 
+##MAY DO
+ - [ ] Add CUDA libs management.
+ - [ ] Add tar gz archive option to backup.
 
 ##Dev Log
+ - (2016-09-10)
+   - Add xkill.png to repo for warning/error messages.
+   - Add and changed warning messages for backup/restore/remove tool and prevent of overwrite/remove current install.
+   - Changed the update.sh way to diff basic.conf and color.conf
+   - Updated EN_PACK (FR_PACK not translated yet)
  - (2016-08-10)
    - Add restoration backed up drivers 'restore_pcks' function.
    - Modified GIT source priviledge management to let default user make a ```git --fecth --dry-run``` to check GIT repos with zen_notify.
