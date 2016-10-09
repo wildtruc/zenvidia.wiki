@@ -48,6 +48,7 @@
    - Add and changed warning messages for backup/restore/remove tool and prevent of overwrite/remove current install.
    - Changed the update.sh way to diff basic.conf and color.conf
    - Updated EN_PACK (FR_PACK not translated yet)
+   - making sure nvidia-prime directory exist before making xorg.conf file.
  - (2016-08-10)
    - Add restoration backed up drivers 'restore_pcks' function.
    - Modified GIT source priviledge management to let default user make a ```git --fecth --dry-run``` to check GIT repos with zen_notify.
@@ -58,7 +59,7 @@
  - (2016-03-10)
    - Changeda few var name to make the code more readable.
    - Remove old unuseful vars.
-   - Add an independant confirmatio window.
+   - Add an independant confirmation window.
    - Add 'broken install repair' in 'tools' menu. It will relink, install, fix an existent Nvidia install on a newly distro/system install (if your Nvidia Dirs are installed on a separate /usr/local partition).
  - (2016-30-09)
    - Added 2 new options in basic.conf redarding xterm window delay before auto close or hold it. Useful when user like to get time to read what's happening in it (like me).
