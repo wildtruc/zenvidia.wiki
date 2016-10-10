@@ -43,6 +43,11 @@
  - [ ] Add tar gz archive option to backup.
 
 ##Dev Log
+ - (2016-10-10)
+   - After a priviledge issue between su and default user, .git directory is now copied into $USER/tmp from local_src for zen_notify.sh checks.
+   - zen_notify_standalone can only be used with -n option until I figure out how to move. 
+   - FR_PACK updated
+   - zenvidia.sh zen_notify.sh updated
  - (2016-09-10)
    - Add xkill.png to repo for warning/error messages.
    - Add and changed warning messages for backup/restore/remove tool and prevent of overwrite/remove current install.
