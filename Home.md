@@ -43,6 +43,12 @@
  - [ ] Add tar gz archive option to backup.
 
 ##Dev Log
+ - (2016-19-10)
+   - After a strange behavior in driver download progress when lauching in ```su -c```, changed the downlaod progress command getting inspiration from ```winetricks``` code (thanks to the team, you learn me something really useful)
+ - (2016-17-10)
+   - changed update.sh behaviour after diff mistakes in script. Applying now a real patch file for conf files, except for basic.conf that only doing conf file update without changing any custom lines.
+ - (2016-15-10)
+   - experimenting new behavior for xterm window (debug phase).
  - (2016-10-10)
    - After a priviledge issue between su and default user, .git directory is now copied into $USER/tmp from local_src for zen_notify.sh checks.
    - zen_notify_standalone can only be used with -n option until I figure out how to move. 
