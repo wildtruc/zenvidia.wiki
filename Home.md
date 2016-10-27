@@ -43,6 +43,9 @@
  - [ ] Add tar gz archive option to backup.
 
 ##Dev Log
+ - (2016-27-10)
+   - It appears that when installing libraires separatly, nvidia-installer remove all driver in modules and in dkms. Had to reverse processe and install librairies first and then modules. Nvidia-installer still fail to install modules because of nvidia-drm, only dkms and direct compil work arround make it.
+   - rename xorg.conf.nvidia.'module version' by xorg.conf.nvidia to prevent overwrite or custom xorg.conf. 
  - (2016-19-10)
    - After a strange behavior in driver download progress when lauching in ```su -c```, changed the downlaod progress command getting inspiration from ```winetricks``` code (thanks to the team, you learn me something really useful)
  - (2016-17-10)
