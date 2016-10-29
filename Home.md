@@ -43,8 +43,11 @@
  - [ ] Add tar gz archive option to backup.
 
 ##Dev Log
+ - (2016-29-10)
+   - Added an installation report for better output clarity.
+   - Fixed zen_notify git update in user temp dir.
  - (2016-27-10)
-   - It appears that when installing libraires separatly, nvidia-installer remove all driver in modules and in dkms. Had to reverse processe and install librairies first and then modules. Nvidia-installer still fail to install modules because of nvidia-drm, only dkms and direct compil work arround make it.
+   - It appears that when installing libraires separatly, nvidia-installer remove all driver in modules and in dkms. Had to reverse processe and install librairies first and then modules. Nvidia-installer still fail to install modules because of nvidia-drm, only dkms and direct compil work-arround make it.
    - rename xorg.conf.nvidia.'module version' by xorg.conf.nvidia to prevent overwrite or custom xorg.conf. 
  - (2016-19-10)
    - After a strange behavior in driver download progress when lauching in ```su -c```, changed the downlaod progress command getting inspiration from ```winetricks``` code (thanks to the team, you learn me something really useful)
@@ -68,7 +71,7 @@
    - Modified GIT source priviledge management to let default user make a ```git --fecth --dry-run``` to check GIT repos with zen_notify.
    - A few little change in 'fix_broken_install'.
  - (2016-04-10)
-   - update.sh : changed insertion/replecement method.
+   - update.sh : changed insertion/replacement method.
    - zenvidia.sh : modified zenvidia_update function for better log ouput.
  - (2016-03-10)
    - Changeda few var name to make the code more readable.
