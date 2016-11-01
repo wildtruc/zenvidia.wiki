@@ -47,6 +47,7 @@
  - (2016-29-10) (20)
    - Added Help Tips, can be disabled in Tools menu.
    - Added zen_notify config edit in Tools menu.
+   - fixed variable mistake in basic.conf diff in update.sh. 
  - (2016-29-10) (19)
    - Added an installation report for better output clarity.
    - Fixed zen_notify git update in user temp dir.
