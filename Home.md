@@ -28,12 +28,13 @@
  - [x] Add a xterm window when building driver for better clarity.
  - [x] Fix libvdpau linking for Optimus (broken, there's no way to play a video with it).
  - [x] Check to not backup active repo twice.
- - [ ] Define all configuration files in install dir /etc.
+ - [ ] ~~Define all configuration files in install dir /etc.~~
  - [x] Auto purge Bumblebee & Prime from old xorg and conf.
  - [ ] Clean the code of old and now useless functions.
- - [ ] Write a Help file.
+ - [ ] Write a Help file (pending).
  - [ ] get user commments (hoping!)
- - [x] rewrite install.sh or write a Makefile.
+ - [x] ~~rewrite install.sh or write a Makefile.~~
+ - [ ] Make a clear xorg diff patching tool.
  - [ ] Add others languages packs (but need translators!).
  - [ ] learn english (sic)
  - [ ] taking some time to drink a beer with friends some day...
@@ -43,7 +44,10 @@
  - [ ] Add tar gz archive option to backup.
 
 ##Dev Log
- - (2016-29-10)
+ - (2016-29-10) (20)
+   - Added Help Tips, can be disabled in Tools menu.
+   - Added zen_notify config edit in Tools menu.
+ - (2016-29-10) (19)
    - Added an installation report for better output clarity.
    - Fixed zen_notify git update in user temp dir.
  - (2016-27-10)
