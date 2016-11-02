@@ -8,7 +8,7 @@
  
   The script use its work-arround to solve that. It's maybe a prime/bumblebee issue, but nothing sure.
  - Because of the driver and libs custom install dirs nvidia-installer send WARNINGS when installing libs. Don't take care of it. Nvidia-installer like to complain anyway.
- - There a very anoying issue with libnvidia-wfb.so over Bumblebee and Prime. The script work arround and replace it by the system default libwfb.so. We still waiting for Nvidia© DEVs to fix this issue, but I don't thing they really care.
+ - There's a very anoying issue with libnvidia-wfb.so over Bumblebee and Prime. The script work arround and replace it by the system default libwfb.so. We still waiting for Nvidia© DEVs to fix this issue, but I don't thing they know something about it.
  - A rescent test and update reveal libnvidia-wfb.so is broken in every kind of install style. So, this is not a Bumblebee/Prime issue.
  - It appears that the install main directory can't be done in any custom way. In example, ```/usr/local/DRIVERS/nvidia``` works for the main environement and native game, but wont for Wine game or Steam. Placed in ```/opt/nvidia``` make it. I will look for some other place to see what's the better. For now default will be on ```/opt```.
 
@@ -41,14 +41,23 @@
  
 ##MAY DO
  - [ ] Add CUDA libs management.
+ - [ ] Add libglvnd developpement source.
+ - [ ] Add Xorg developpement source for Optimus VSYNC managment (ABI23).
  - [ ] Add tar gz archive option to backup.
 
 ##Dev Log
+ - (2016-02-11) (21) > upload by mistake as 20
+   - Refreshed remove_pcks design for multi files selection and remove.
+   - Added libglvnd warning to install libraries report.
+   - Fixed lib ld.so.conf config for Prime during post install process.
+   - Added Prime setup tool in Tools menu and in post install process.
+   - Performed some install and tools tests over single GPU device and Optimus with success (Fedora 24).
  - (2016-29-10) (20)
    - Added Help Tips, can be disabled in Tools menu.
    - Added zen_notify config edit in Tools menu.
    - fixed variable mistake in basic.conf diff in update.sh.
-   - fixed basic.conf diff regex and IFS in update.sh. 
+   - fixed basic.conf diff regex and IFS in update.sh.
+   - fixed unfinished command install direct 'from net'.
  - (2016-29-10) (19)
    - Added an installation report for better output clarity.
    - Fixed zen_notify git update in user temp dir.
