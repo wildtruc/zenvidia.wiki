@@ -30,10 +30,11 @@
  - [x] Check to not backup active repo twice.
  - [ ] ~~Define all configuration files in install dir /etc.~~
  - [x] Auto purge Bumblebee & Prime from old xorg and conf.
- - [ ] Clean the code of old and now useless functions.
+ - [x] Clean the code of old and now useless functions.
+ - [ ] Add Primus rebuild to update to each new driver version (mandatory)
  - [ ] Write a Help file (pending).
  - [ ] get user commments (hoping!)
- - [x] ~~rewrite install.sh or write a Makefile.~~
+ - [x] ~~rewrite install.sh or~~ write a Makefile.
  - [ ] Make a clear xorg diff patching tool.
  - [ ] Add others languages packs (but need translators!).
  - [ ] learn english (sic)
@@ -46,6 +47,9 @@
  - [ ] Add tar gz archive option to backup.
 
 ##Dev Log
+ - (2016-04-11) (22)
+   - Modified menu and help tips to be displayed in case of basic conf context (dkms, optimus, etc), so menus will only diplay what was configured during install or by user. This behaviour is to prevent user confusion between different install types.
+   - zen_notify is now set by default to 'z' (nvidia driver and zenvidida only)  
  - (2016-02-11) (21) > upload by mistake as 20
    - Refreshed remove_pcks design for multi files selection and remove.
    - Added libglvnd warning to install libraries report.
