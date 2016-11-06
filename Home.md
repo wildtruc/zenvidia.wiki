@@ -30,7 +30,7 @@
  - [x] Add a xterm window when building driver for better clarity.
  - [x] Fix libvdpau linking for Optimus (broken, there's no way to play a video with it).
  - [x] Check to not backup active repo twice.
- - [ ] ~~ Define all configuration files in install dir /etc.~~
+ - [ ] ~~Define all configuration files in install dir /etc.~~
  - [x] Auto purge Bumblebee & Prime from old xorg and conf.
  - [x] Clean the code of old and now useless functions.
  - [x] Add Primus rebuild to update to each new driver version (mandatory)
