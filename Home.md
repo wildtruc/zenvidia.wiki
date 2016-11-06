@@ -1,8 +1,10 @@
 # Zenvidia Wiki
-[[/capture/swiss_knife.png]]
+[[/capture/swiss_knife-1024.png]]
 ------------
 ##Known Issues
 
+ 
+ - It seems to have an issue with 'sudo' command pass in zenity password UI. ~~Trying to figure out and fix as soon as possible.~~ This is fixed by replacing ```sudo``` by ```sudo -S```, but zenity password still prompt for password if zenvidia is restart because ```sudo -S``` keep bit suid set for one minute or two. Anoying. Debian users may be prefer to use ```su``` command instead and Ubuntu users to set their envirronment to use ```su``` root command. Will fiure how to change this directly by the script.
  - Bescause of many changes in the code, install.sh is probably useless at the moment. It has been replaced by a classic Makefile. So, no custom install yet.
  - There's a nvidia-drm issue with nevidia-installer. Nvidia-installer send ERROR messsage because it try to unload nvidia-drm no matter '--skip-module-unload' is passed or not.
  
@@ -28,10 +30,10 @@
  - [x] Add a xterm window when building driver for better clarity.
  - [x] Fix libvdpau linking for Optimus (broken, there's no way to play a video with it).
  - [x] Check to not backup active repo twice.
- - [ ] ~~Define all configuration files in install dir /etc.~~
+ - [ ] ~~ Define all configuration files in install dir /etc.~~
  - [x] Auto purge Bumblebee & Prime from old xorg and conf.
  - [x] Clean the code of old and now useless functions.
- - [ ] Add Primus rebuild to update to each new driver version (mandatory)
+ - [x] Add Primus rebuild to update to each new driver version (mandatory)
  - [ ] Write a Help file (pending).
  - [ ] get user commments (hoping!)
  - [x] ~~rewrite install.sh or~~ write a Makefile.
@@ -47,9 +49,17 @@
  - [ ] Add tar gz archive option to backup.
 
 ##Dev Log
+ - (2016-06-11) (23)
+   - Added Bumblebee/Prime service checker in case of Optimus display management switch.
+   - Added help tip for zen_notify and current config display. 
+   - Added Prime current setup display to Prime tool.
+   - Fixed nvidia-prime-select issue (remove nvidia.rc link when switching to non permanent).
+   - zenvida icon/logo updated.
+   - updated Ubuntu, Debian conf files to 'sudo -S' instead of 'sudo' (zenity password issue)
  - (2016-04-11) (22)
-   - Modified menu and help tips to be displayed in case of basic conf context (dkms, optimus, etc), so menus will only diplay what was configured during install or by user. This behaviour is to prevent user confusion between different install types.
-   - zen_notify is now set by default to 'z' (nvidia driver and zenvidida only)  
+   - Modified menu and help tips to be displayed in case of basic conf context (dkms, optimus, etc), so menus will only display what was configured during install or by user. This behaviour is to prevent user confusion between different install types.
+   - zen_notify is now set by default to 'z' (nvidia driver and zenvidida only)
+   - Added Primus libGL rebuild 
  - (2016-02-11) (21) > upload by mistake as 20
    - Refreshed remove_pcks design for multi files selection and remove.
    - Added libglvnd warning to install libraries report.
