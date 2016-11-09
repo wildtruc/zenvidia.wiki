@@ -46,7 +46,8 @@
 ##Dev Log
  - (2016-09-11) (25)
    - Added first xorg conf diff patching, will normaly update newly created xorg during install with the already present custom xorg conf.
-   - Fix a few bugs, including missing xorg conf file for single type install (sic!) 
+   - Fix a few bugs, including missing xorg conf file for single type install (sic!)
+   - Change update.sh and Make file a bit.
  - (2016-06-11) (23)
    - Added Bumblebee/Prime service checker in case of Optimus display management switch.
    - Added help tip for zen_notify and current config display. 
