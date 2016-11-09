@@ -1,17 +1,12 @@
-# Zenvidia Wiki
 [[/capture/swiss_knife-1024.png]]
 ------------
 ##Known Issues
 
- 
- - It seems to have an issue with 'sudo' command pass in zenity password UI. ~~Trying to figure out and fix as soon as possible.~~ This is fixed by replacing ```sudo``` by ```sudo -S```, but zenity password still prompt for password if zenvidia is restart because ```sudo -S``` keep bit suid set for one minute or two. Anoying. Debian users may be prefer to use ```su``` command instead and Ubuntu users to set their envirronment to use ```su``` root command. Will fiure how to change this directly by the script.
- - Bescause of many changes in the code, install.sh is probably useless at the moment. It has been replaced by a classic Makefile. So, no custom install yet.
- - There's a nvidia-drm issue with nevidia-installer. Nvidia-installer send ERROR messsage because it try to unload nvidia-drm no matter '--skip-module-unload' is passed or not.
- 
-  The script use its work-arround to solve that. It's maybe a prime/bumblebee issue, but nothing sure.
- - Because of the driver and libs custom install dirs nvidia-installer send WARNINGS when installing libs. Don't take care of it. Nvidia-installer like to complain anyway.
- - There's a very anoying issue with libnvidia-wfb.so over Bumblebee and Prime. The script work arround and replace it by the system default libwfb.so. We still waiting for Nvidia© DEVs to fix this issue, but I don't thing they know something about it.
- - A rescent test and update reveal libnvidia-wfb.so is broken in every kind of install style. So, this is not a Bumblebee/Prime issue.
+ - It seems to have an issue with 'sudo' command pass in zenity password UI. This is fixed by replacing ```sudo``` by ```sudo -S```, but zenity password still prompt for password if zenvidia is restart because ```sudo -S``` keep bit suid set for one minute or two. Anoying. Debian users may be prefer to use ```su``` command instead and Ubuntu users to set their envirronment to use ```su``` root command. Will figure how to change this directly by the script.
+ - Bescause of many changes in the code, install.sh is probably useless at the moment. It has been replaced by a classic Makefile.
+ - There's a nvidia-drm issue with nevidia-installer. Nvidia-installer send ERROR messsage because it try to unload nvidia-drm no matter '--skip-module-unload' is passed or not. The script use its work-arround to solve that. It's maybe a prime/bumblebee issue, but nothing sure.
+ - Because of the driver and libs custom install dirs nvidia-installer send WARNINGS when installing libs. Don't take care of it. Nvidia-installer like to complain anyway. If the issue cause the libs being not correctly installed, just restart the install, it will probably fix.
+ - There's a very anoying issue with libnvidia-wfb.so, this lib is broken in every kind of way. The script work arround and replace it by the system default libwfb.so. We still waiting for Nvidia© DEVs to fix this issue, but I don't thing they know something about it.
  - It appears that the install main directory can't be done in any custom way. In example, ```/usr/local/DRIVERS/nvidia``` works for the main environement and native game, but wont for Wine game or Steam. Placed in ```/opt/nvidia``` make it. I will look for some other place to see what's the better. For now default will be on ```/opt```.
 
 ##Possible Issues
@@ -37,7 +32,7 @@
  - [ ] Write a Help file (pending).
  - [ ] get user commments (hoping!)
  - [x] ~~rewrite install.sh or~~ write a Makefile.
- - [ ] Make a clear xorg diff patching tool.
+ - [x] Make a clear xorg diff patching tool (need feedback).
  - [ ] Add others languages packs (but need translators!).
  - [ ] learn english (sic)
  - [ ] taking some time to drink a beer with friends some day...
@@ -49,6 +44,9 @@
  - [ ] Add tar gz archive option to backup.
 
 ##Dev Log
+ - (2016-09-11) (25)
+   - Added first xorg conf diff patching, will normaly update newly created xorg during install with the already present custom xorg conf.
+   - Fix a few bugs, including missing xorg conf file for single type install (sic!) 
  - (2016-06-11) (23)
    - Added Bumblebee/Prime service checker in case of Optimus display management switch.
    - Added help tip for zen_notify and current config display. 
