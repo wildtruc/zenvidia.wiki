@@ -45,6 +45,9 @@
 
 ##Dev Log
  - (2016-09-11) (25)
+   - fixed stupid error (forgot to comment dev only lines)
+   - updated FR langage pack.
+ - (2016-09-11) (25)
    - Added first xorg conf diff patching, will normaly update newly created xorg during install with the already present custom xorg conf.
    - Fix a few bugs, including missing xorg conf file for single type install (sic!)
    - Change update.sh and Make file a bit.
