@@ -44,6 +44,8 @@
  - [ ] Add tar gz archive option to backup.
 
 ##Dev Log
+ - (2016-13-11) (26)
+   - minor updates in language packs and corresponding in script. Still need to changes the whole behaviour of messages. Will come...
  - (2016-09-11) (25)
    - fixed stupid error (forgot to comment dev only lines)
    - updated FR langage pack.
