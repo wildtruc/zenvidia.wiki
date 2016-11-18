@@ -109,7 +109,7 @@
    - update.sh : changed insertion/replacement method.
    - zenvidia.sh : modified zenvidia_update function for better log ouput.
  - (2016-03-10)
-   - Changeda few var name to make the code more readable.
+   - Changed a few var name to make the code more readable.
    - Remove old unuseful vars.
    - Add an independant confirmation window.
    - Add 'broken install repair' in 'tools' menu. It will relink, install, fix an existent Nvidia install on a newly distro/system install (if your Nvidia Dirs are installed on a separate /usr/local partition).
