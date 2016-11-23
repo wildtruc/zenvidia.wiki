@@ -44,6 +44,11 @@
  - [ ] Add tar gz archive option to backup.
 
 ##Dev Log
+ - (2016-21-11) (28)
+   - Minor updates in installation report display (languages adaptation).   
+   - Re-design zen_notify_standalone for driver check only.
+   - Fixed typing error in Bumblebee install function.
+   - Added first Arch Linux distro plugin.
  - (2016-18-11) (27)
    - Added Gksu password entry UI for Debian and other Ubuntu like distros. This will normaly fix the unexpected behaviour of Zenity password entry with sudo method.
  - (2016-13-11) (26)
@@ -54,7 +59,7 @@
  - (2016-09-11) (25)
    - Added first xorg conf diff patching, will normaly update newly created xorg during install with the already present custom xorg conf.
    - Fix a few bugs, including missing xorg conf file for single type install (sic!)
-   - Change update.sh and Make file a bit.
+   - Change update.sh and Make file a bit better.
  - (2016-06-11) (23)
    - Added Bumblebee/Prime service checker in case of Optimus display management switch.
    - Added help tip for zen_notify and current config display. 
