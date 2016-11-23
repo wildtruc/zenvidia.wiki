@@ -44,7 +44,7 @@
  - [ ] Add tar gz archive option to backup.
 
 ##Dev Log
- - (2016-21-11) (28)
+ - (2016-23-11) (28)
    - Minor updates in installation report display (languages adaptation).   
    - Re-design zen_notify_standalone for driver check only.
    - Fixed typing error in Bumblebee install function.
