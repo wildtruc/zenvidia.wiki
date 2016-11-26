@@ -2,6 +2,7 @@
 ------------
 ##Known Issues
 
+ - \[ Fixed - update 28 \] Made a stupid mistake in conditional syntax. For already installed script there is no other way except reinstall the script by git repo (git pull > make install). Well, it enlight me over the fact this not a good idea to make code when you're ill.  
  - \[ Fixed - update 27 \] It seems to have an issue with 'sudo' command pass in zenity password UI. This is fixed by replacing ```sudo``` by ```sudo -S```, but zenity password still prompt for password if zenvidia is restart because ```sudo -S``` keep bit suid set for one minute or two. Anoying. Debian users may be prefer to use ```su``` command instead and Ubuntu users to set their envirronment to use ```su``` root command. Will figure how to change this directly by the script.
  - Bescause of many changes in the code, install.sh is probably useless at the moment. It has been replaced by a classic Makefile.
  - There's a nvidia-drm issue with nevidia-installer. Nvidia-installer send ERROR messsage because it try to unload nvidia-drm no matter '--skip-module-unload' is passed or not. The script use its work-around to solve that. It's maybe a prime/bumblebee issue, but nothing sure.
@@ -20,7 +21,7 @@
  - [x] Fix OpenCL conf in /etc/OpenCL (finally not needed)
  - [x] Fix Backup function.
  - [x] Fix GLX test for Prime use.
- - [ ] Write per distro plugin out of the code (pending).
+ - [ ] Write per distro plugin out of the code ((left: gentoo)).
  - [x] Write color scheme outside the code, better way to customized gui colors.
  - [x] Add a xterm window when building driver for better clarity.
  - [x] Fix libvdpau linking for Optimus (broken, there's no way to play a video with it).
@@ -44,11 +45,13 @@
  - [ ] Add tar gz archive option to backup.
 
 ##Dev Log
- - (2016-23-11) (28)
+ - (2016-26-11) (28)
    - Minor updates in installation report display (languages adaptation).   
    - Re-design zen_notify_standalone for driver check only.
    - Fixed typing error in Bumblebee install function.
    - Added first Arch Linux distro plugin.
+   - Fixed Makefile share/applications & pixmaps directories creation at install (user notice)
+   - fixed a conditional syntax fatal error.
  - (2016-18-11) (27)
    - Added Gksu password entry UI for Debian and other Ubuntu like distros. This will normaly fix the unexpected behaviour of Zenity password entry with sudo method.
  - (2016-13-11) (26)
