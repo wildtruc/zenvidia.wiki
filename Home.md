@@ -17,9 +17,10 @@
 
 ##TODO
 
+ - [ ] Add Vulkan libraires support.
  - [ ] Control and change some nv_cmd_install_libs options
- - [ ] Move report_log to a temp file instead of in code list.
- - [ ] Looking if there is a way to manage Vulkan librairies. 
+ - [x] Move report_log to a temp file instead of in code list.
+ - [x] Looking if there is a way to manage Vulkan librairies. 
  - [x] Include zenvidia update in update tools 
  - [x] Fix OpenCL conf in /etc/OpenCL (finally not needed)
  - [x] Fix Backup function.
@@ -46,9 +47,13 @@
  - [ ] Add tar gz archive option to backup.
 
 ##Dev Log
+ - (2016-16-12) (30)
+   - Changer install report display method (from a temp file instead of a per function list one)
+   - Modified a few text display tabulations.
+   - Fixed install type wrong conditionnal security (if_single, if_optimus functions).
  - (2016-01-12) (29)
    - Fixed a few mistakes in prime_setup, nv_cmd_install_libs (I don't want to talk about it...)
-   - \[Out of code\] Change rc.nvidia remove way in nvidia-prime-select for nvida only mode.
+   - \[Out of code\] Change ```rc.nvidia``` remove way in nvidia-prime-select for ```nvidia only mode```.
  - (2016-26-11) (28)
    - Minor updates in installation report display (languages adaptation).   
    - Re-design zen_notify_standalone for driver check only.
