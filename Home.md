@@ -47,6 +47,9 @@
  - [ ] Add tar gz archive option to backup.
 
 ##Dev Log
+ - (2017-08-04) (31)
+   - Fix broken 'Update driver fir an other kernel'. Function wasn't launching akternative DDKMS/source install.
+   - Change main fonts width and fix tab and translation as appropriate.
  - (2016-16-12) (30)
    - Changer install report display method (from a temp file instead of a per function list one)
    - Modified a few text display tabulations.
