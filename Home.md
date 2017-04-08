@@ -1,6 +1,6 @@
 [[/capture/swiss_knife-1024.png]]
 ------------
-##Known Issues
+## Known Issues
 
  - \[ Fixed - update 28 \] Made a stupid mistake in conditional syntax. For already installed script there is no other way except reinstall the script by git repo (git pull > make install). Well, it enlight me over the fact this not a good idea to make code when you're ill.  
  - \[ Fixed - update 27 \] It seems to have an issue with 'sudo' command pass in zenity password UI. This is fixed by replacing ```sudo``` by ```sudo -S```, but zenity password still prompt for password if zenvidia is restart because ```sudo -S``` keep bit suid set for one minute or two. Anoying. Debian users may be prefer to use ```su``` command instead and Ubuntu users to set their envirronment to use ```su``` root command. Will figure how to change this directly by the script.
@@ -10,12 +10,12 @@
  - There's a very anoying issue with libnvidia-wfb.so, this lib is broken in every kind of way. The script work around and replace it by the system default libwfb.so. We still waiting for Nvidia© DEVs to fix this issue, but I don't thing they know something about it.
  - It appears that the install main directory can't be done in any custom way. In example, ```/usr/local/DRIVERS/nvidia``` works for the main environement and native game, but wont for Wine game or Steam. Placed in ```/opt/nvidia``` make it. I will look for some other place to see what's the better. For now default will be on ```/opt```.
 
-##Possible Issues
+## Possible Issues
  - Ubuntu and Debian Like users: If you experience problems with Wine games or apps, tell me. The directories where the libs are pointing is very long and Wine could have some difficulties to find them. We will find a way to fix this.
 
 ------------
 
-##TODO
+## TODO
 
  - [ ] Add Vulkan libraires support.
  - [ ] Control and change some nv_cmd_install_libs options
@@ -40,15 +40,15 @@
  - [x] Make a clear xorg diff patching tool (need feedback).
  - [ ] Add others languages packs (but need translators!).
  
-##MAY DO
+## MAY DO
  - [ ] Add CUDA libs management.
  - [ ] Add libglvnd developpement source.
  - [ ] Add Xorg developpement source for Optimus VSYNC managment (ABI23).
  - [ ] Add tar gz archive option to backup.
 
-##Dev Log
+## Dev Log
  - (2017-08-04) (31)
-   - Fix broken 'Update driver fir an other kernel'. Function wasn't launching akternative DDKMS/source install.
+   - Fix broken 'Update driver for an other kernel'. Function wasn't launching akternative DDKMS/source install.
    - Change main fonts width and fix tab and translation as appropriate.
  - (2016-16-12) (30)
    - Changer install report display method (from a temp file instead of a per function list one)
@@ -172,7 +172,7 @@
  - (2016-14-09) - Changed Prime compile behaviour. Pull resquest on GIT repo wasn't very clear.
  - (2016-13-09) - Add Unbuntu/Mint, Mageia, OpenMandriva to plugins repo.
 
-##Zenvidia in pictures
+## Zenvidia in pictures
  Zenvidia main menu | Driver install menu
  ------------------ | -------------------
  [[/capture/zen_master.png]] | [[/capture/zen_install.png]] 
