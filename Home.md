@@ -2,6 +2,7 @@
 ------------
 ## Known Issues
 
+ - There an issue with Optimus when downloading and installing Prime. Installed driver version is missing and didn't end the install process correctly. If this is an update, it's no really a big deal, but if it's a first install, it just wont do.  
  - \[ Fixed - update 28 \] Made a stupid mistake in conditional syntax. For already installed script there is no other way except reinstall the script by git repo (git pull > make install). Well, it enlight me over the fact this not a good idea to make code when you're ill.  
  - \[ Fixed - update 27 \] It seems to have an issue with 'sudo' command pass in zenity password UI. This is fixed by replacing ```sudo``` by ```sudo -S```, but zenity password still prompt for password if zenvidia is restart because ```sudo -S``` keep bit suid set for one minute or two. Anoying. Debian users may be prefer to use ```su``` command instead and Ubuntu users to set their envirronment to use ```su``` root command. Will figure how to change this directly by the script.
  - Bescause of many changes in the code, install.sh is probably useless at the moment. It has been replaced by a classic Makefile.
@@ -17,6 +18,7 @@
 
 ## TODO
 
+ - [ ] Fix Prime version checker.
  - [ ] Add Vulkan libraires support.
  - [ ] Control and change some nv_cmd_install_libs options
  - [x] Move report_log to a temp file instead of in code list.
@@ -47,6 +49,8 @@
  - [ ] Add tar gz archive option to backup.
 
 ## Dev Log
+ - (3017-06-06) (32)
+   - 
  - (2017-08-04) (31)
    - Fix broken 'Update driver for an other kernel'. Function wasn't launching akternative DDKMS/source install.
    - Change main fonts width and fix tab and translation as appropriate.
