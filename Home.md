@@ -50,9 +50,9 @@
 
 ## Dev Log
  - (3017-06-06) (32)
-   - 
+   - Updated nvidia ftp server to http.
  - (2017-08-04) (31)
-   - Fix broken 'Update driver for an other kernel'. Function wasn't launching akternative DDKMS/source install.
+   - Fix broken 'Update driver for an other kernel'. Function wasn't launching alternative DKMS/source install.
    - Change main fonts width and fix tab and translation as appropriate.
  - (2016-16-12) (30)
    - Changer install report display method (from a temp file instead of a per function list one)
