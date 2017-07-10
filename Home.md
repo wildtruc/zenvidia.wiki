@@ -18,7 +18,7 @@
 
 ## TODO
 
- - [ ] Fix Prime version checker.
+ - [ ] Fix Prime nvidia driver version checker.
  - [ ] Add Vulkan libraires support.
  - [ ] Control and change some nv_cmd_install_libs options
  - [x] Move report_log to a temp file instead of in code list.
@@ -49,7 +49,10 @@
  - [ ] Add tar gz archive option to backup.
 
 ## Dev Log
- - (3017-06-06) (32)
+ - (2017-07-10) (33)
+   - the were an issue with restore_pcks fn that wasn't restore nvidia's ld.so.conf files.
+   -  
+ - (2017-06-06) (32)
    - Updated nvidia ftp server to http.
  - (2017-08-04) (31)
    - Fix broken 'Update driver for an other kernel'. Function wasn't launching alternative DKMS/source install.
