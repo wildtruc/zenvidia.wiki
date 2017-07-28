@@ -18,7 +18,7 @@
 
 ## TODO
 
- - [ ] Fix Prime nvidia driver version checker.
+ - [x] Fix Prime nvidia driver version checker.
  - [ ] Add Vulkan libraires support.
  - [ ] Control and change some nv_cmd_install_libs options
  - [x] Move report_log to a temp file instead of in code list.
@@ -46,12 +46,14 @@
  - [ ] Add CUDA libs management.
  - [ ] Add libglvnd developpement source.
  - [ ] Add Xorg developpement source for Optimus VSYNC managment (ABI23).
- - [ ] Add tar gz archive option to backup.
+ - [x] Add tar gz archive option to backup.
 
 ## Dev Log
+ - (2017-07-28) (34)
+   - Bug Fix: Prime driver version checker was unproperly set and filter when install directly after download. This is untested, but it was probably the same with other direct install method after download.
+   - Add compressd tar.gz file to backup function set by default (backups can take a lot of place). The function use nv_build_dkms or nv_cmd_make_src if modules are not present in runing kernel.
  - (2017-07-10) (33)
-   - the were an issue with restore_pcks fn that wasn't restore nvidia's ld.so.conf files.
-   -  
+   - There were an issue with restore_pcks fn that wasn't restore nvidia's ld.so.conf files.
  - (2017-06-06) (32)
    - Updated nvidia ftp server to http.
  - (2017-08-04) (31)
